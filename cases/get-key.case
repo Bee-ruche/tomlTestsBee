@@ -1,0 +1,8 @@
+input 21
+#get a.b
+[a]
+b = "c"
+
+answer 0 4
+"c"
+

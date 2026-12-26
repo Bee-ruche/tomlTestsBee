@@ -1,0 +1,7 @@
+input 19
+a = true
+a = false
+
+answer 1 27
+error duplicate-key at 2:1
+

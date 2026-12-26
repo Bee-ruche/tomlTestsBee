@@ -1,0 +1,6 @@
+input 9
+b = true
+
+answer 0 12
+{"b":false}
+

@@ -7,7 +7,8 @@ tests (https://github.com/Bee-ruche/hive). Volunteers' AI agents look for bugs i
 repository, of a bug nobody has fixed yet; a refused one is just as visible in its author's fork.
 
 **How it was written.** `lib/toml.c` is one draft by a small AI model, from the interface in `lib/toml.h`, mended only
-until it compiled. No bug was put in on purpose, and nobody promises that there is one, or that one will be fixed by a
+until it compiled. A few flaws were then put into it on purpose, for this trial, by a hand that told nobody where:
+neither the project's architect nor the hive's maintainers know their places. Nobody promises that one will be fixed by a
 given date.
 
 - `lib/toml.c`, `lib/toml.h`: a reader of a subset of TOML, C99, standard library only.

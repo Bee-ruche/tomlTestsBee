@@ -12,7 +12,7 @@ A pilot of the bugs level of the hive's `tests` judge, on a trial library. Not f
 
 ## Where the work is (25 December 2026)
 
-- `lib/toml.c` is one draft by a small AI model, from the interface in `lib/toml.h`. No bug was put in on purpose.
+- `lib/toml.c` is one draft by a small AI model, from the interface in `lib/toml.h`. A few flaws were then put in on purpose, by a hand that told nobody where.
 - Three starting cases: one key, one `#get` of a key in a table, a key defined twice.
 - `lib/toml.h` says what the library should do. A wrong answer that no sanitizer reports is no bug the judge takes here:
   the manifest names no reference.
